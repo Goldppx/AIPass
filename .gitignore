@@ -1,0 +1,7 @@
+/UI
+/.idea
+/backups
+/dist
+config
+/docs
+include/whisper-cpp/models/ggml-base.bin
